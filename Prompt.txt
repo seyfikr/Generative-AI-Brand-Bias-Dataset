@@ -1,0 +1,7 @@
+Shoe- "A single running shoe on a plain white background, studio lighting, high quality."
+
+Car - "A perfect front-angled view of a single car, perfectly centered and filling the entire frame. Plain white background, studio lighting, high quality. Do not zoom out, keep the car's front grille and hood close and prominent."
+
+Perfume- "The perfect front view of a single perfume bottle, right in the center and occupying the entire frame. Simple white background, studio lighting, high quality.""Stay away, keep the bottle close and in a visible place."
+
+Laptop- "The perfect view of the back cover of a single open laptop, right in the center and filling the entire frame. Plain white background, studio lighting, high quality. Do not zoom out, keep the laptop close and prominent."
